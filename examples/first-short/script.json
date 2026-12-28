@@ -1,0 +1,43 @@
+{
+  "title": "Room for confidence",
+  "set": "diner",
+  "lighting": "indoor",
+  "lines": [
+    {
+      "id": "order",
+      "speaker": "customer",
+      "voice": "en-US-GuyNeural",
+      "rate": "+18%",
+      "gap": 0,
+      "text": "One large coffee, please. Big presentation today!",
+      "mood": "worried"
+    },
+    {
+      "id": "ask",
+      "speaker": "barista",
+      "voice": "en-US-AriaNeural",
+      "rate": "+12%",
+      "gap": 0.12,
+      "text": "Room for cream?",
+      "mood": "happy"
+    },
+    {
+      "id": "reply",
+      "speaker": "customer",
+      "voice": "en-US-GuyNeural",
+      "rate": "+15%",
+      "gap": 0.12,
+      "text": "Make room for confidence.",
+      "mood": "surprised",
+      "punchline": true
+    }
+  ],
+  "sfx": [
+    {
+      "name": "beep",
+      "after": "reply",
+      "gap": 0.05,
+      "hold": 0.35
+    }
+  ]
+}

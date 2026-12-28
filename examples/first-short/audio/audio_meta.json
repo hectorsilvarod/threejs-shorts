@@ -1,0 +1,392 @@
+{
+  "duration": 6.963,
+  "placed": {
+    "order": 0.12,
+    "ask": 3.837,
+    "reply": 4.946,
+    "beep@reply": 6.463
+  },
+  "captions": [
+    {
+      "text": "One",
+      "source": "One",
+      "start": 0.17,
+      "end": 0.414,
+      "speech_end": 0.414,
+      "line": "order",
+      "speaker": "customer",
+      "break_after": false
+    },
+    {
+      "text": "large",
+      "source": "large",
+      "start": 0.435,
+      "end": 0.668,
+      "speech_end": 0.668,
+      "line": "order",
+      "speaker": "customer",
+      "break_after": false
+    },
+    {
+      "text": "coffee",
+      "source": "coffee,",
+      "start": 0.689,
+      "end": 1.06,
+      "speech_end": 1.06,
+      "line": "order",
+      "speaker": "customer",
+      "break_after": true
+    },
+    {
+      "text": "please",
+      "source": "please.",
+      "start": 1.208,
+      "end": 1.611,
+      "speech_end": 1.611,
+      "line": "order",
+      "speaker": "customer",
+      "break_after": true
+    },
+    {
+      "text": "Big",
+      "source": "Big",
+      "start": 2.345,
+      "end": 2.567,
+      "speech_end": 2.567,
+      "line": "order",
+      "speaker": "customer",
+      "break_after": false
+    },
+    {
+      "text": "presentation",
+      "source": "presentation",
+      "start": 2.588,
+      "end": 3.213,
+      "speech_end": 3.213,
+      "line": "order",
+      "speaker": "customer",
+      "break_after": false
+    },
+    {
+      "text": "today!",
+      "source": "today!",
+      "start": 3.234,
+      "end": 3.637,
+      "speech_end": 3.637,
+      "line": "order",
+      "speaker": "customer",
+      "break_after": true
+    },
+    {
+      "text": "Room",
+      "source": "Room",
+      "start": 3.887,
+      "end": 4.199,
+      "speech_end": 4.199,
+      "line": "ask",
+      "speaker": "barista",
+      "break_after": false
+    },
+    {
+      "text": "for",
+      "source": "for",
+      "start": 4.211,
+      "end": 4.345,
+      "speech_end": 4.345,
+      "line": "ask",
+      "speaker": "barista",
+      "break_after": false
+    },
+    {
+      "text": "cream?",
+      "source": "cream?",
+      "start": 4.356,
+      "end": 4.746,
+      "speech_end": 4.746,
+      "line": "ask",
+      "speaker": "barista",
+      "break_after": true
+    },
+    {
+      "text": "Make",
+      "source": "Make",
+      "start": 4.996,
+      "end": 5.268,
+      "speech_end": 5.268,
+      "line": "reply",
+      "speaker": "customer",
+      "break_after": false,
+      "punchline_line": true
+    },
+    {
+      "text": "room",
+      "source": "room",
+      "start": 5.29,
+      "end": 5.518,
+      "speech_end": 5.518,
+      "line": "reply",
+      "speaker": "customer",
+      "break_after": false,
+      "punchline_line": true
+    },
+    {
+      "text": "for",
+      "source": "for",
+      "start": 5.529,
+      "end": 5.692,
+      "speech_end": 5.692,
+      "line": "reply",
+      "speaker": "customer",
+      "break_after": false,
+      "punchline_line": true
+    },
+    {
+      "text": "confidence",
+      "source": "confidence.",
+      "start": 5.703,
+      "end": 6.333,
+      "speech_end": 6.333,
+      "line": "reply",
+      "speaker": "customer",
+      "break_after": true,
+      "punchline_line": true,
+      "punchline": true
+    }
+  ],
+  "phrases": [
+    {
+      "text": "One large",
+      "start": 0,
+      "end": 0.689,
+      "speech_end": 0.668,
+      "speaker": "customer",
+      "color": "#FFD84D",
+      "phrase": true,
+      "words": [
+        {
+          "text": "One",
+          "start": 0.17,
+          "end": 0.414,
+          "speaker": "customer"
+        },
+        {
+          "text": "large",
+          "start": 0.435,
+          "end": 0.668,
+          "speaker": "customer"
+        }
+      ],
+      "line": "order"
+    },
+    {
+      "text": "coffee",
+      "start": 0.689,
+      "end": 1.208,
+      "speech_end": 1.06,
+      "speaker": "customer",
+      "color": "#FFD84D",
+      "phrase": true,
+      "words": [
+        {
+          "text": "coffee",
+          "start": 0.689,
+          "end": 1.06,
+          "speaker": "customer"
+        }
+      ],
+      "line": "order"
+    },
+    {
+      "text": "please",
+      "start": 1.208,
+      "end": 1.711,
+      "speech_end": 1.611,
+      "speaker": "customer",
+      "color": "#FFD84D",
+      "phrase": true,
+      "words": [
+        {
+          "text": "please",
+          "start": 1.208,
+          "end": 1.611,
+          "speaker": "customer"
+        }
+      ],
+      "line": "order"
+    },
+    {
+      "text": "Big",
+      "start": 2.288,
+      "end": 2.588,
+      "speech_end": 2.567,
+      "speaker": "customer",
+      "color": "#FFD84D",
+      "phrase": true,
+      "words": [
+        {
+          "text": "Big",
+          "start": 2.345,
+          "end": 2.567,
+          "speaker": "customer"
+        }
+      ],
+      "line": "order"
+    },
+    {
+      "text": "presentation",
+      "start": 2.588,
+      "end": 3.234,
+      "speech_end": 3.213,
+      "speaker": "customer",
+      "color": "#FFD84D",
+      "phrase": true,
+      "words": [
+        {
+          "text": "presentation",
+          "start": 2.588,
+          "end": 3.213,
+          "speaker": "customer"
+        }
+      ],
+      "line": "order"
+    },
+    {
+      "text": "today!",
+      "start": 3.234,
+      "end": 3.737,
+      "speech_end": 3.637,
+      "speaker": "customer",
+      "color": "#FFD84D",
+      "phrase": true,
+      "words": [
+        {
+          "text": "today!",
+          "start": 3.234,
+          "end": 3.637,
+          "speaker": "customer"
+        }
+      ],
+      "line": "order"
+    },
+    {
+      "text": "Room",
+      "start": 3.887,
+      "end": 4.211,
+      "speech_end": 4.199,
+      "speaker": "barista",
+      "color": "#5CE1E6",
+      "phrase": true,
+      "words": [
+        {
+          "text": "Room",
+          "start": 3.887,
+          "end": 4.199,
+          "speaker": "barista"
+        }
+      ],
+      "line": "ask"
+    },
+    {
+      "text": "for cream?",
+      "start": 4.211,
+      "end": 4.846,
+      "speech_end": 4.746,
+      "speaker": "barista",
+      "color": "#5CE1E6",
+      "phrase": true,
+      "words": [
+        {
+          "text": "for",
+          "start": 4.211,
+          "end": 4.345,
+          "speaker": "barista"
+        },
+        {
+          "text": "cream?",
+          "start": 4.356,
+          "end": 4.746,
+          "speaker": "barista"
+        }
+      ],
+      "line": "ask"
+    },
+    {
+      "text": "Make room",
+      "start": 4.996,
+      "end": 5.529,
+      "speech_end": 5.518,
+      "speaker": "customer",
+      "color": "#FFD84D",
+      "phrase": true,
+      "words": [
+        {
+          "text": "Make",
+          "start": 4.996,
+          "end": 5.268,
+          "speaker": "customer"
+        },
+        {
+          "text": "room",
+          "start": 5.29,
+          "end": 5.518,
+          "speaker": "customer"
+        }
+      ],
+      "line": "reply"
+    },
+    {
+      "text": "for confidence",
+      "start": 5.529,
+      "end": 6.833,
+      "speech_end": 6.333,
+      "speaker": "customer",
+      "color": "#FFD84D",
+      "phrase": true,
+      "words": [
+        {
+          "text": "for",
+          "start": 5.529,
+          "end": 5.692,
+          "speaker": "customer"
+        },
+        {
+          "text": "confidence",
+          "start": 5.703,
+          "end": 6.333,
+          "speaker": "customer"
+        }
+      ],
+      "line": "reply",
+      "punchline": true
+    }
+  ],
+  "lines": [
+    {
+      "id": "order",
+      "speaker": "customer",
+      "text": "One large coffee, please. Big presentation today!",
+      "start": 0.12,
+      "end": 3.717,
+      "next_line_start": 3.837
+    },
+    {
+      "id": "ask",
+      "speaker": "barista",
+      "text": "Room for cream?",
+      "start": 3.837,
+      "end": 4.826,
+      "next_line_start": 4.946
+    },
+    {
+      "id": "reply",
+      "speaker": "customer",
+      "text": "Make room for confidence.",
+      "start": 4.946,
+      "end": 6.413,
+      "punchline": true
+    }
+  ],
+  "caption_version": "2.1",
+  "voice": "edge-tts",
+  "music": false
+}

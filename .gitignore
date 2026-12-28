@@ -1,0 +1,33 @@
+# Dependencies and Python environments
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated renders
+output/
+renders/
+frames/
+*.mp4
+*.mov
+*.webm
+
+# Local secrets and environment files
+.env
+.env.*
+*.pem
+*.key
+
+# Logs and operating system files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# README preview assets are intentionally tracked
+!assets/demo.gif
+!assets/demo-cover.png

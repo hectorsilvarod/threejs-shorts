@@ -1,0 +1,97 @@
+{
+  "coverTime": 1,
+  "shots": [
+    {
+      "name": "establishing_wide",
+      "cam": {
+        "px": 0.25,
+        "py": 2.05,
+        "pz": 6.7,
+        "lx": 0,
+        "ly": 1.55,
+        "lz": 0,
+        "fov": 46,
+        "roll": 0
+      },
+      "camEnd": {
+        "px": 0.05,
+        "py": 2,
+        "pz": 6.3,
+        "lx": 0,
+        "ly": 1.55,
+        "lz": 0,
+        "fov": 46,
+        "roll": 0
+      },
+      "shake": 0.001,
+      "qa": {
+        "actors": [
+          "customer",
+          "barista"
+        ]
+      }
+    },
+    {
+      "name": "barista_medium",
+      "startLine": "ask",
+      "cam": {
+        "px": -0.8,
+        "py": 2,
+        "pz": 6.3,
+        "lx": 0,
+        "ly": 1.55,
+        "lz": 0,
+        "fov": 46,
+        "roll": 0
+      },
+      "camEnd": {
+        "px": -0.6,
+        "py": 1.98,
+        "pz": 6.1,
+        "lx": 0,
+        "ly": 1.55,
+        "lz": 0,
+        "fov": 46,
+        "roll": 0
+      },
+      "shake": 0.001,
+      "qa": {
+        "actors": [
+          "customer",
+          "barista"
+        ]
+      }
+    },
+    {
+      "name": "punchline",
+      "startLine": "reply",
+      "cam": {
+        "px": -0.15,
+        "py": 2,
+        "pz": 6.1,
+        "lx": 0,
+        "ly": 1.55,
+        "lz": 0,
+        "fov": 46,
+        "roll": 0
+      },
+      "camEnd": {
+        "px": 0,
+        "py": 1.95,
+        "pz": 5.8,
+        "lx": 0,
+        "ly": 1.55,
+        "lz": 0,
+        "fov": 46,
+        "roll": 0
+      },
+      "shake": 0.001,
+      "qa": {
+        "actors": [
+          "customer",
+          "barista"
+        ]
+      }
+    }
+  ]
+}

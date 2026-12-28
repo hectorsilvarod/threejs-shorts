@@ -1,0 +1,32 @@
+<!doctype html>
+<html><head><title>threejs-shorts</title><meta charset="utf-8">
+<style>
+  html,body{margin:0;padding:0;background:#000;overflow:hidden}
+  canvas{display:block;position:absolute;left:0;top:0}
+  @font-face{font-family:'Montserrat';src:url('/assets/fonts/Montserrat-VariableFont_wght.ttf');font-weight:100 900}
+</style>
+<script>
+  // Record loaded timelines so the shared QA gate can check their subtitles.
+  window.__threejsShortsTimelines = [];
+  const originalResponseJSON = Response.prototype.json;
+  Response.prototype.json = async function (...args) {
+    const data = await originalResponseJSON.apply(this, args);
+    if (data && typeof data === "object" && Array.isArray(data.captions)) {
+      window.__threejsShortsTimelines.push(data);
+    }
+    return data;
+  };
+</script>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js"}}</script>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<canvas id="cap" width="1080" height="1920"></canvas>
+<script type="module">
+  const params = new URLSearchParams(location.search);
+  const sceneMod = params.get("scene") || "/examples/first-short/scene.js";
+  const { installBrowserLook } = await import("/src/look.js");
+  installBrowserLook();
+  await import(sceneMod);
+</script>
+</body></html>
